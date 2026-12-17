@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T18:29:54+08:00",
+  "updated_at": "2026-12-17T18:59:55+08:00",
   "plan": "Free",
   "percent_used": 7,
   "resets_at": "2026-12-21T07:29:00+08:00",
   "additional_tokens": {
     "percent_used": 0,
-    "left_label": "剩余 329 亿个词元"
+    "left_label": "32B tokens left"
   }
 }
